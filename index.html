@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Movie Search App</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Movie Search App</h1>
+        <p class="subtitle">
+            Discover movies and save your favorites
+        </p>
+
+        <div class="search-box">
+
+            <input type="text" id="movieInput" placeholder="Search movies...">
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+        </div>
+
+        <h3 id="resultCount"></h3>
+
+        <h2 class="favorites-heading">
+            ❤️ Favorite Movies
+        </h2>
+
+        <div id="favoritesContainer"></div>
+
+        <div id="loading">
+            <div class="spinner"></div>
+        </div>
+
+        <div id="movieContainer"></div>
+
+    </div>
+
+    <!-- Modal -->
+
+    <div id="movieModal" class="modal">
+
+        <div class="modal-content">
+
+            <span id="closeModal">&times;</span>
+
+            <div id="movieDetails"></div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        Built by Lasya Sri
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
